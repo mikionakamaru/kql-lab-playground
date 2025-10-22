@@ -7,21 +7,19 @@ O KQL Lab: Advanced Hunting Playground é uma landing page responsiva e interati
 🎯 Funcionalidades
 10 queries KQL essenciais para Advanced Hunting (com botões, código copiável e tabelas demo)
 
-Playground 100% em português
+. Playground 100% em português <br>
+. Visuals inspirados no Microsoft Learn/Azure <br>
+. Tabelas fictícias com estrutura baseada em ambientes reais <br>
+. Recursos técnicos: diagramas, tabelas e dicas de hunting <br>
+. Botão de conexão direto com o autor no LinkedIn <br>
+. Rodapé com recursos de aprendizado e informações do autor
 
-Visuals inspirados no Microsoft Learn/Azure
 
-Tabelas fictícias com estrutura baseada em ambientes reais
-
-Recursos técnicos: diagramas, tabelas e dicas de hunting
-
-Botão de conexão direto com o autor no LinkedIn
-
-Rodapé com recursos de aprendizado e informações do autor
+![Preview](assets/preview.png)
 
 🖥️ Demonstração
 Acesse a versão online:
 https://mikionakamaru.github.io/kql-lab-playground/
 
 🔒 Aviso
-Ambiente simulado, sem uso de dados reais. Código aberto para fins educacionais e experimentação em cibersegurança.
+Ambiente simulado, sem uso de dados reais.
