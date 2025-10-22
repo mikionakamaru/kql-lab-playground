@@ -768,6 +768,15 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
+                <div>
+                    <h4>📚 Recursos de Aprendizado</h4>
+                    <ul>
+                        <li><a href="https://docs.microsoft.com/en-us/azure/data-explorer/kusto/query/" target="_blank">Documentação Oficial KQL</a></li>
+                        <li><a href="https://docs.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-overview" target="_blank">Advanced Hunting - Microsoft Defender</a></li>
+                        <li><a href="https://docs.microsoft.com/en-us/azure/sentinel/hunting" target="_blank">Hunting no Azure Sentinel</a></li>
+                        <li><a href="https://github.com/Azure/Azure-Sentinel" target="_blank">Azure Sentinel no GitHub</a></li>
+                    </ul>
+                </div>
                 
                 <div>
                     <h4>👨‍💻 Sobre o Autor</h4>
@@ -792,11 +801,11 @@
 | take 10`,
                 headers: ["TimeGenerated", "AlertId", "Severity", "Title", "DeviceName"],
                 data: [
-                    ["2024-10-22T14:30:00Z", "ALT001", "High", "Suspeita de malware detectada", "DESKTOP-ABC123"],
-                    ["2024-10-22T14:15:00Z", "ALT002", "Medium", "Login suspeito detectado", "LAPTOP-XYZ789"],
-                    ["2024-10-22T14:00:00Z", "ALT003", "Low", "Arquivo potencialmente perigoso", "SERVER-DEF456"],
-                    ["2024-10-22T13:45:00Z", "ALT004", "High", "Conexão de rede suspeita", "WORKSTATION-GHI012"],
-                    ["2024-10-22T13:30:00Z", "ALT005", "Medium", "Processo anômalo executado", "DESKTOP-JKL345"]
+                    ["2025-10-22T14:30:00Z", "ALT001", "High", "Suspeita de malware detectada", "DESKTOP-ABC123"],
+                    ["2025-10-22T14:15:00Z", "ALT002", "Medium", "Login suspeito detectado", "LAPTOP-XYZ789"],
+                    ["2025-10-22T14:00:00Z", "ALT003", "Low", "Arquivo potencialmente perigoso", "SERVER-DEF456"],
+                    ["2025-10-22T13:45:00Z", "ALT004", "High", "Conexão de rede suspeita", "WORKSTATION-GHI012"],
+                    ["2025-10-22T13:30:00Z", "ALT005", "Medium", "Processo anômalo executado", "DESKTOP-JKL345"]
                 ]
             },
             {
@@ -828,11 +837,11 @@
 | take 10`,
                 headers: ["Timestamp", "DeviceName", "LogonType", "ActionType", "AccountName"],
                 data: [
-                    ["2024-10-22T14:25:00Z", "DESKTOP-ABC123", "RemoteInteractive", "LogonFailed", "usuario.suspeito@empresa.com"],
-                    ["2024-10-22T14:20:00Z", "LAPTOP-XYZ789", "RemoteInteractive", "LogonFailed", "admin.temp@empresa.com"],
-                    ["2024-10-22T14:15:00Z", "SERVER-DEF456", "RemoteInteractive", "LogonFailed", "service.account@empresa.com"],
-                    ["2024-10-22T14:10:00Z", "WORKSTATION-GHI012", "RemoteInteractive", "LogonFailed", "guest.user@empresa.com"],
-                    ["2024-10-22T14:05:00Z", "DESKTOP-JKL345", "RemoteInteractive", "LogonFailed", "test.account@empresa.com"]
+                    ["2025-10-22T14:25:00Z", "DESKTOP-ABC123", "RemoteInteractive", "LogonFailed", "usuario.suspeito@empresa.com"],
+                    ["2025-10-22T14:20:00Z", "LAPTOP-XYZ789", "RemoteInteractive", "LogonFailed", "admin.temp@empresa.com"],
+                    ["2025-10-22T14:15:00Z", "SERVER-DEF456", "RemoteInteractive", "LogonFailed", "service.account@empresa.com"],
+                    ["2025-10-22T14:10:00Z", "WORKSTATION-GHI012", "RemoteInteractive", "LogonFailed", "guest.user@empresa.com"],
+                    ["2025-10-22T14:05:00Z", "DESKTOP-JKL345", "RemoteInteractive", "LogonFailed", "test.account@empresa.com"]
                 ]
             },
             {
@@ -844,11 +853,11 @@
 | take 10`,
                 headers: ["Timestamp", "DeviceName", "FileName", "ProcessCommandLine", "AccountName"],
                 data: [
-                    ["2024-10-22T14:30:00Z", "DESKTOP-ABC123", "powershell.exe", "powershell.exe -ExecutionPolicy Bypass", "SISTEMA\\Administrator"],
-                    ["2024-10-22T14:29:00Z", "LAPTOP-XYZ789", "cmd.exe", "cmd.exe /c whoami", "EMPRESA\\joao.silva"],
-                    ["2024-10-22T14:28:00Z", "SERVER-DEF456", "notepad.exe", "notepad.exe C:\\temp\\config.txt", "EMPRESA\\maria.santos"],
-                    ["2024-10-22T14:27:00Z", "WORKSTATION-GHI012", "chrome.exe", "chrome.exe --new-window", "EMPRESA\\pedro.costa"],
-                    ["2024-10-22T14:26:00Z", "DESKTOP-JKL345", "explorer.exe", "explorer.exe /select,C:\\Users", "EMPRESA\\ana.oliveira"]
+                    ["2025-10-22T14:30:00Z", "DESKTOP-ABC123", "powershell.exe", "powershell.exe -ExecutionPolicy Bypass", "SISTEMA\\Administrator"],
+                    ["2025-10-22T14:29:00Z", "LAPTOP-XYZ789", "cmd.exe", "cmd.exe /c whoami", "EMPRESA\\joao.silva"],
+                    ["2025-10-22T14:28:00Z", "SERVER-DEF456", "notepad.exe", "notepad.exe C:\\temp\\config.txt", "EMPRESA\\maria.santos"],
+                    ["2025-10-22T14:27:00Z", "WORKSTATION-GHI012", "chrome.exe", "chrome.exe --new-window", "EMPRESA\\pedro.costa"],
+                    ["2025-10-22T14:26:00Z", "DESKTOP-JKL345", "explorer.exe", "explorer.exe /select,C:\\Users", "EMPRESA\\ana.oliveira"]
                 ]
             },
             {
@@ -862,11 +871,11 @@
 | take 10`,
                 headers: ["Timestamp", "DeviceName", "ActionType", "InitiatingProcessFileName", "FileName", "FolderPath"],
                 data: [
-                    ["2024-10-22T14:25:00Z", "DESKTOP-ABC123", "FileCreated", "chrome.exe", "documento.pdf", "C:\\Users\\joao\\Downloads"],
-                    ["2024-10-22T14:20:00Z", "LAPTOP-XYZ789", "FileCreated", "msedge.exe", "planilha.xlsx", "C:\\Users\\maria\\Downloads"],
-                    ["2024-10-22T14:15:00Z", "SERVER-DEF456", "FileCreated", "firefox.exe", "imagem.jpg", "C:\\Users\\pedro\\Downloads"],
-                    ["2024-10-22T14:10:00Z", "WORKSTATION-GHI012", "FileCreated", "chrome.exe", "arquivo.zip", "C:\\Users\\ana\\Downloads"],
-                    ["2024-10-22T14:05:00Z", "DESKTOP-JKL345", "FileCreated", "msedge.exe", "video.mp4", "C:\\Users\\carlos\\Downloads"]
+                    ["2025-10-22T14:25:00Z", "DESKTOP-ABC123", "FileCreated", "chrome.exe", "documento.pdf", "C:\\Users\\joao\\Downloads"],
+                    ["2025-10-22T14:20:00Z", "LAPTOP-XYZ789", "FileCreated", "msedge.exe", "planilha.xlsx", "C:\\Users\\maria\\Downloads"],
+                    ["2025-10-22T14:15:00Z", "SERVER-DEF456", "FileCreated", "firefox.exe", "imagem.jpg", "C:\\Users\\pedro\\Downloads"],
+                    ["2025-10-22T14:10:00Z", "WORKSTATION-GHI012", "FileCreated", "chrome.exe", "arquivo.zip", "C:\\Users\\ana\\Downloads"],
+                    ["2025-10-22T14:05:00Z", "DESKTOP-JKL345", "FileCreated", "msedge.exe", "video.mp4", "C:\\Users\\carlos\\Downloads"]
                 ]
             },
             {
@@ -878,11 +887,11 @@
 | sort by Timestamp desc`,
                 headers: ["Timestamp", "DeviceName", "RemoteUrl", "RemotePort", "ActionType", "ReportId"],
                 data: [
-                    ["2024-10-22T14:30:00Z", "DESKTOP-ABC123", "malicious-site.xyz", 443, "ConnectionSuccess", "RPT001"],
-                    ["2024-10-22T14:25:00Z", "LAPTOP-XYZ789", "suspicious-domain.xyz", 80, "ConnectionAttempt", "RPT002"],
-                    ["2024-10-22T14:20:00Z", "SERVER-DEF456", "192.168.1.100", 4444, "ConnectionSuccess", "RPT003"],
-                    ["2024-10-22T14:15:00Z", "WORKSTATION-GHI012", "bad-actor.xyz", 8080, "ConnectionFailed", "RPT004"],
-                    ["2024-10-22T14:10:00Z", "DESKTOP-JKL345", "10.0.0.50", 4444, "ConnectionAttempt", "RPT005"]
+                    ["2025-10-22T14:30:00Z", "DESKTOP-ABC123", "malicious-site.xyz", 443, "ConnectionSuccess", "RPT001"],
+                    ["2025-10-22T14:25:00Z", "LAPTOP-XYZ789", "suspicious-domain.xyz", 80, "ConnectionAttempt", "RPT002"],
+                    ["2025-10-22T14:20:00Z", "SERVER-DEF456", "192.168.1.100", 4444, "ConnectionSuccess", "RPT003"],
+                    ["2025-10-22T14:15:00Z", "WORKSTATION-GHI012", "bad-actor.xyz", 8080, "ConnectionFailed", "RPT004"],
+                    ["2025-10-22T14:10:00Z", "DESKTOP-JKL345", "10.0.0.50", 4444, "ConnectionAttempt", "RPT005"]
                 ]
             },
             {
@@ -895,10 +904,10 @@
 | sort by Timestamp desc`,
                 headers: ["Timestamp", "DeviceName", "InitiatingProcessFileName", "FileName", "FolderPath", "ReportId"],
                 data: [
-                    ["2024-10-22T14:30:00Z", "DESKTOP-ABC123", "winword.exe", "cmd.exe", "C:\\Windows\\System32", "ASR001"],
-                    ["2024-10-22T14:25:00Z", "LAPTOP-XYZ789", "excel.exe", "powershell.exe", "C:\\Windows\\System32\\WindowsPowerShell", "ASR002"],
-                    ["2024-10-22T14:20:00Z", "SERVER-DEF456", "powerpnt.exe", "wscript.exe", "C:\\Windows\\System32", "ASR003"],
-                    ["2024-10-22T14:15:00Z", "WORKSTATION-GHI012", "outlook.exe", "cscript.exe", "C:\\Windows\\System32", "ASR004"]
+                    ["2025-10-22T14:30:00Z", "DESKTOP-ABC123", "winword.exe", "cmd.exe", "C:\\Windows\\System32", "ASR001"],
+                    ["2025-10-22T14:25:00Z", "LAPTOP-XYZ789", "excel.exe", "powershell.exe", "C:\\Windows\\System32\\WindowsPowerShell", "ASR002"],
+                    ["2025-10-22T14:20:00Z", "SERVER-DEF456", "powerpnt.exe", "wscript.exe", "C:\\Windows\\System32", "ASR003"],
+                    ["2025-10-22T14:15:00Z", "WORKSTATION-GHI012", "outlook.exe", "cscript.exe", "C:\\Windows\\System32", "ASR004"]
                 ]
             },
             {
@@ -916,10 +925,10 @@
 | sort by Timestamp desc`,
                 headers: ["DeviceName", "AVMode", "OSPlatform", "Timestamp"],
                 data: [
-                    ["DESKTOP-ABC123", "EDR Blocked", "Windows 11", "2024-10-22T14:30:00Z"],
-                    ["LAPTOP-XYZ789", "EDR Blocked", "Windows 10", "2024-10-22T14:25:00Z"],
-                    ["SERVER-DEF456", "EDR Blocked", "Windows Server 2022", "2024-10-22T14:20:00Z"],
-                    ["WORKSTATION-GHI012", "EDR Blocked", "Windows 11", "2024-10-22T14:15:00Z"]
+                    ["DESKTOP-ABC123", "EDR Blocked", "Windows 11", "2025-10-22T14:30:00Z"],
+                    ["LAPTOP-XYZ789", "EDR Blocked", "Windows 10", "2025-10-22T14:25:00Z"],
+                    ["SERVER-DEF456", "EDR Blocked", "Windows Server 2022", "2025-10-22T14:20:00Z"],
+                    ["WORKSTATION-GHI012", "EDR Blocked", "Windows 11", "2025-10-22T14:15:00Z"]
                 ]
             },
             {
@@ -938,10 +947,10 @@
 | order by Timestamp desc`,
                 headers: ["Timestamp", "DeviceName", "ThreatName", "FileName", "WasExecutingWhileDetected", "WasRemediated"],
                 data: [
-                    ["2024-10-22T14:30:00Z", "DESKTOP-ABC123", "PUA:Win32/Adware.Generic", "suspicious-app.exe", "True", "True"],
-                    ["2024-10-22T14:25:00Z", "LAPTOP-XYZ789", "PUA:Win32/ToolbarModifier", "toolbar-installer.exe", "False", "True"],
-                    ["2024-10-22T14:20:00Z", "SERVER-DEF456", "PUA:Win32/PotentiallyUnwanted", "cleaner-tool.exe", "True", "False"],
-                    ["2024-10-22T14:15:00Z", "WORKSTATION-GHI012", "PUA:Win32/BrowserModifier", "search-helper.exe", "False", "True"]
+                    ["2025-10-22T14:30:00Z", "DESKTOP-ABC123", "PUA:Win32/Adware.Generic", "suspicious-app.exe", "True", "True"],
+                    ["2025-10-22T14:25:00Z", "LAPTOP-XYZ789", "PUA:Win32/ToolbarModifier", "toolbar-installer.exe", "False", "True"],
+                    ["2025-10-22T14:20:00Z", "SERVER-DEF456", "PUA:Win32/PotentiallyUnwanted", "cleaner-tool.exe", "True", "False"],
+                    ["2025-10-22T14:15:00Z", "WORKSTATION-GHI012", "PUA:Win32/BrowserModifier", "search-helper.exe", "False", "True"]
                 ]
             },
             {
@@ -952,10 +961,10 @@
 | where SoftwareName contains "deepseek"`,
                 headers: ["DiscoverTime", "DeviceName", "SoftwareName", "Version", "Publisher"],
                 data: [
-                    ["2024-10-22T14:00:00Z", "DESKTOP-ABC123", "DeepSeek AI Assistant", "2.1.0", "DeepSeek Technologies"],
-                    ["2024-10-22T13:45:00Z", "LAPTOP-XYZ789", "DeepSeek Code Editor", "1.5.3", "DeepSeek Technologies"],
-                    ["2024-10-22T13:30:00Z", "SERVER-DEF456", "DeepSeek Analytics", "3.0.1", "DeepSeek Technologies"],
-                    ["2024-10-22T13:15:00Z", "WORKSTATION-GHI012", "DeepSeek Browser Plugin", "1.2.8", "DeepSeek Technologies"]
+                    ["2025-10-22T14:00:00Z", "DESKTOP-ABC123", "DeepSeek AI Assistant", "2.1.0", "DeepSeek Technologies"],
+                    ["2025-10-22T13:45:00Z", "LAPTOP-XYZ789", "DeepSeek Code Editor", "1.5.3", "DeepSeek Technologies"],
+                    ["2025-10-22T13:30:00Z", "SERVER-DEF456", "DeepSeek Analytics", "3.0.1", "DeepSeek Technologies"],
+                    ["2025-10-22T13:15:00Z", "WORKSTATION-GHI012", "DeepSeek Browser Plugin", "1.2.8", "DeepSeek Technologies"]
                 ]
             }
         ];
